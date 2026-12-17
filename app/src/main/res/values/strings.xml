@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">SafeCheck</string>
+    <string name="logo_description">SafeCheck security shield logo</string>
+    <string name="screen_capture_channel_name">Screen Safety Scan</string>
+    <string name="screen_capture_notification_title">SafeCheck Live Screen Check</string>
+    <string name="screen_capture_notification_body">Capturing one frame to scan for scam links or messages</string>
+</resources>

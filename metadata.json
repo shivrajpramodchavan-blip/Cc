@@ -1,0 +1,6 @@
+{
+  "name": "SafeCheck",
+  "description": "Mobile cyber safety app protecting users from scams, phishing links, fraudulent screenshots, and fake KYC calls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

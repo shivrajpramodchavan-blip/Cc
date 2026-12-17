@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer cream shield -->
+    <path
+        android:fillColor="#FFF8F1"
+        android:pathData="M54,23 L79,32.5 C79,55 71,73 54,85 C37,73 29,55 29,32.5 Z" />
+    <!-- Inner peach crest -->
+    <path
+        android:fillColor="#FFEDD5"
+        android:pathData="M54,28 L74,35.6 C74,53.5 67.5,68.5 54,79 C40.5,68.5 34,53.5 34,35.6 Z" />
+    <!-- Core orange shield -->
+    <path
+        android:fillColor="#EA580C"
+        android:pathData="M54,31.5 L70.5,37.8 C70.5,52.5 64.8,65.2 54,74.2 C43.2,65.2 37.5,52.5 37.5,37.8 Z" />
+    <!-- Crisp cream checkmark -->
+    <path
+        android:fillColor="#FFF8F1"
+        android:pathData="M43.5,53.5 L50.5,60.5 L65.5,45.5 L68.8,48.8 L50.5,67.1 L40.2,56.8 Z" />
+</vector>
